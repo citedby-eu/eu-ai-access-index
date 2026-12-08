@@ -29,4 +29,6 @@ CC BY 4.0. Cite as "CitedBy AI-Access Index, November 2026" with a link to https
 
 The crawl is repeated each month on the newest Tranco list; the latest run is always at https://citedby.eu/data/ai-access-index
 
+Check which AI crawlers your own robots.txt blocks, free: https://citedby.eu/tools/ai-crawler-check?utm_source=github&utm_medium=referral&utm_campaign=hero_links_202612&utm_content=gh_ai_access_index
+
 Contact: hello@citedby.eu
